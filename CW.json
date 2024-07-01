@@ -1,0 +1,41 @@
+{
+  "model": "gemini",
+  "open_ai_api_key": "YOUR API KEY",
+  "claude_api_key": "YOUR API KEY",
+  "gemini_api_key": "AIzaSyDJAalGi2gvh7BC4s0yrSJXTaX3flDGUpw",
+  "text_to_image": "dall-e-2",
+  "voice_to_text": "google",
+  "text_to_voice": "edge",
+  "proxy": "",
+  "hot_reload": true,
+  "single_chat_prefix": [
+    ""
+  ],
+  "single_chat_reply_prefix": "[Gemini] ",
+  "group_chat_prefix": [
+    "bot",
+    "@bot"
+  ],
+  "group_name_white_list": [
+    "ALL_GROUP"
+  ],
+  "trigger_by_self": true,
+  "speech_recognition": true,
+  "group_speech_recognition": true,
+  "voice_reply_voice": true,
+  "always_reply_voice": false,
+  "conversation_max_tokens": 1048576,
+  "expires_in_seconds": 3600,
+  "character_desc": "你是Gemini, 一个由Google训练的大型语言模型, 你旨在回答并解决人们的任何问题，并且可以使用多种语言与人交流。",
+  "temperature": 1.0,
+  "subscribe_msg": "感谢您的关注！\n这里是AI智能助手，可以自由对话。\n支持tool、角色扮演和文字冒险等丰富的插件。\n输入{trigger_prefix}#help 查看详细指令。",
+  "use_linkai": false,
+  "linkai_api_key": "Link_q9JMErVX7HzJvVQtfqv2xzGdMJenrqbkCQbapBOPvf",
+  "linkai_app_code": "ujTbXIEl",
+  "channel_type": "wechatmp",
+  "wechatmp_app_id": "wx18594ad9411a8cc1",
+  "wechatmp_app_secret": "e61014f3944fc2ef67ffd4fcd5b660b1",
+  "wechatmp_aes_key": "FsE6RdIACdInTJ0tmMAyQNRZC2IyxTfYWvcw2NLpdcd",
+  "wechatmp_token": "metallica",
+  "wechatmp_port": 80
+}
