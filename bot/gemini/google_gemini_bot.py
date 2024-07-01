@@ -43,7 +43,7 @@ class GoogleGeminiBot(Bot):
             }
             model = genai.GenerativeModel(model_name="gemini-1.5-pro-latest", generation_config=generation_config)
             response = model.generate_content(gemini_messages)
-            reply_text = response.text.replace("*","")
+            reply_text = response.text.replace("*","").replace("#","")
             self.sessions.session_reply(reply_text, session_id)
             logger.info(f"[Gemini] reply={reply_text}")
             return Reply(ReplyType.TEXT, reply_text)
