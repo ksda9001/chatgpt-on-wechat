@@ -25,7 +25,7 @@
   "group_speech_recognition": true,
   "voice_reply_voice": true,
   "always_reply_voice": false,
-  "conversation_max_tokens": 1048576,
+  "conversation_max_tokens": 2097152,
   "expires_in_seconds": 3600,
   "character_desc": "你是Gemini, 一个由Google训练的大型语言模型, 你旨在回答并解决人们的任何问题，并且可以使用多种语言与人交流。",
   "temperature": 1.0,

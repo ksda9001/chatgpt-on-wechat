@@ -39,7 +39,7 @@ class GoogleGeminiBot(Bot):
                 "temperature": 1,
                 "top_p": 0.95,
                 "top_k": 0,
-                "max_output_tokens": 1048576,
+                "max_output_tokens": 2097152,
             }
             genai.GenerativeModel(model_name="gemini-1.5-pro-latest", generation_config=generation_config)
             response = model.generate_content(gemini_messages)
