@@ -41,7 +41,7 @@ class GoogleGeminiBot(Bot):
                 "top_k": 0,
                 "max_output_tokens": 2097152,
             }
-            genai.GenerativeModel(model_name="gemini-1.5-pro-latest", generation_config=generation_config)
+            model = genai.GenerativeModel(model_name="gemini-1.5-pro-latest", generation_config=generation_config)
             response = model.generate_content(gemini_messages)
             reply_text = response.text
             self.sessions.session_reply(reply_text, session_id)
