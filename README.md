@@ -1,1 +1,1 @@
-一个AI接入微信的项目 fork from https://gitee.com/zhayujie/chatgpt-on-wechat 增强了其中的语音输出&文本输出 仅用于学习、研究，请勿商用
+一个AI接入微信的项目, fork from https://gitee.com/zhayujie/chatgpt-on-wechat 增强了其中的语音输出&文本输出 仅用于学习、研究，请勿商用
