@@ -6,6 +6,20 @@ A Python bot framework connecting language models to messaging channels such as 
 
 > This is historical documentation. Model names, prices, account requirements, messaging integrations, and deployment offers in the 2023 source docs may no longer apply. Use legitimate accounts and APIs, obtain consent from conversation participants, and keep keys and chat content out of the repository. No model, messaging, or deployment service was accessed for this documentation update.
 
+## First call: try terminal mode rather than connecting WeChat
+
+To check this historical framework's chat behavior, use an invented question rather than a real conversation. The root app.py provides a terminal mode (--cmd), so there is no need to connect a WeChat channel first.
+
+1. Set up the isolated Python environment and dependencies below, copy config-template.json into a local config.json, supply your own authorized API credentials, and verify compatibility between the current provider/model and old client.
+2. Select the terminal channel (channel_type = terminal), or explicitly request it in your local run:
+
+```sh
+python app.py --cmd
+```
+
+3. At the User: prompt, submit a non-personal test sentence such as “Explain a Pomodoro timer in one sentence.” If the old client is compatible, usage is available, and the request succeeds, expect a Bot: reply. The model request may incur charges.
+4. Only try other channels in explicitly authorized test conversations; real WeChat/WeCom connectivity was not tested. On startup or model failure, first check configuration, dependency versions and service compatibility. Do not repeatedly sign in or use unknown credentials.
+
 ## Features in the historical release
 
 - Private/group text conversations with configurable triggers and multi-turn context.
